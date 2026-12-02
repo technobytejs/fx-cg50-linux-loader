@@ -22,7 +22,7 @@ _linux_copy_and_jump:
 	jmp	@r0
 	 nop
 	.align 2
-.Lnewsp:	.long	0x8c7e0000
+.Lnewsp:	.long	0x8c4d0000
 .Lentry:	.long	0x8c002000
 	.size _linux_copy_and_jump, .-_linux_copy_and_jump
 

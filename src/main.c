@@ -20,7 +20,7 @@
 #include <string.h>
 
 #define KERNEL_SRC	0x8c4e0000u
-#define KERNEL_MAX	0x00300000u		/* 0x0c4e0000..0x0c7e0000 */
+#define KERNEL_MAX	0x00310000u		/* 0x0c4e0000..0x0c7f0000 */
 #define DTB_SRC		0x8c7f0000u
 #define DTB_PHYS	0x0c7f0000u
 #define KERNEL_PHYS	0x8c001000u
